@@ -1,6 +1,6 @@
 # Hi, I'm Samer Albardan 👋
 
-**AI/ML Engineer & Team Lead @ Ericsson** · Karlskrona, Sweden 🇸🇪
+**AI/ML Engineer @ Ericsson** · Karlskrona, Sweden 🇸🇪
 
 I build production AI systems — LLM applications, Retrieval-Augmented Generation, and agentic workflows — with a focus on **measured quality**: every system I ship comes with an evaluation harness, not just a demo.
 
